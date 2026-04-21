@@ -1,0 +1,10 @@
+AWS EBS Security Best Practices
+
+EBS volumes should be encrypted to protect data at rest.
+
+Best Practices:
+- Set encrypted = true.
+- Use KMS for encryption management.
+
+Risk:
+Unencrypted volumes may expose sensitive data if compromised.

@@ -1,0 +1,12 @@
+AWS Security Best Practices - Security Groups
+
+Security groups act as virtual firewalls controlling inbound and outbound traffic.
+
+Best Practices:
+- Do not allow 0.0.0.0/0 for sensitive ports such as SSH (22) or RDP (3389).
+- Restrict CIDR blocks to trusted IP ranges.
+- Follow the principle of least exposure.
+- Regularly audit open ports.
+
+Risk:
+Allowing 0.0.0.0/0 exposes infrastructure to internet-wide scanning and brute-force attacks.

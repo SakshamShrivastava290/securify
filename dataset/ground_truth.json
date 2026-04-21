@@ -1,0 +1,12 @@
+{
+  "sg_open.tf": ["SG_OPEN_001"],
+  "iam_wildcard.tf": ["IAM_WILDCARD_001"],
+  "s3_public.tf": ["S3_PUBLIC_001"],
+  "ebs_unencrypted.tf": ["EBS_ENCRYPT_001"],
+  "secure_config.tf": [],
+  "mixed_issues.tf": ["SG_OPEN_001", "IAM_WILDCARD_001"],
+  "multi_resource.tf": ["SG_OPEN_001", "EBS_ENCRYPT_001"],
+  "iam_secure.tf": [],
+  "sg_secure.tf": [],
+  "s3_secure.tf": []
+}

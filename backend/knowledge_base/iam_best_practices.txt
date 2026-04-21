@@ -1,0 +1,11 @@
+AWS IAM Best Practices - Least Privilege
+
+IAM policies should follow the Principle of Least Privilege.
+
+Best Practices:
+- Avoid using wildcard (*) in Action or Resource fields.
+- Grant only necessary permissions.
+- Separate administrative roles from application roles.
+
+Risk:
+Wildcard permissions may allow privilege escalation and full account compromise.

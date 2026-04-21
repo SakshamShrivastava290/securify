@@ -1,0 +1,148 @@
+# =====================================
+# 🔹 Python Core
+# =====================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# Logs
+*.log
+logs/
+*.out
+nohup.out
+
+# Testing / coverage
+.coverage
+.coverage.*
+.pytest_cache/
+.mypy_cache/
+.tox/
+.nox/
+
+# =====================================
+# 🔹 Virtual Environments
+# =====================================
+
+.env
+.env.*
+*.env
+.venv/
+venv/
+env/
+ENV/
+backend/.env
+frontend/.env
+node_modules/
+__pycache__/
+
+# =====================================
+# 🔹 Secrets & API Keys
+# =====================================
+
+config.env
+settings.env
+secrets.json
+credentials.json
+*.key
+*.pem
+
+# =====================================
+# 🔹 Databases
+# =====================================
+
+*.sqlite3
+*.db
+*.sqlite
+
+# =====================================
+# 🔹 RAG / Vector Databases
+# =====================================
+
+vector_db/
+chroma_db/
+faiss_index/
+pinecone_cache/
+weaviate_data/
+milvus_data/
+
+# Agent memory storage
+memory_store/
+agent_memory/
+
+# =====================================
+# 🔹 LLM / Model Files
+# =====================================
+
+model_cache/
+hf_cache/
+transformers_cache/
+
+# Large model weights
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.gguf
+*.ggml
+
+# Serialized models
+*.pkl
+*.joblib
+
+# =====================================
+# 🔹 Tool Outputs / Generated Files
+# =====================================
+
+generated_outputs/
+reports/
+analysis_results/
+temp_files/
+cache/
+
+# =====================================
+# 🔹 Jupyter
+# =====================================
+
+.ipynb_checkpoints/
+
+# =====================================
+# 🔹 IDE / Editor
+# =====================================
+
+.idea/
+.vscode/
+.spyderproject
+.spyproject
+.DS_Store
+
+# =====================================
+# 🔹 Docker
+# =====================================
+
+docker-compose.override.yml
+*.dockerfile
+
+# =====================================
+# 🔹 Frontend (If You Add One)
+# =====================================
+
+node_modules/
+.next/
+build/
+dist/
+
+# =====================================
+# 🔹 OS / Misc
+# =====================================
+
+.virtual_documents/
+.scraper_cache/
